@@ -1,6 +1,6 @@
 # TPSG implementation plan
 
-> The [Master Platform Blueprint v2](master-platform-blueprint-v2.md) is the complete product requirements and architecture review draft. Keep the current public foundation as a sample-only concept. The next extensive feature work is gated on review of the blueprint, pilot rules, privacy boundaries, and source access.
+> The [Master Platform Blueprint v2](master-platform-blueprint-v2.md) is the TPSG requirements review draft. The separate [ZAR master technical specification](zar-master-spec-v1.md) covers the ZAR economic product and its Phase 0 audit. Keep the current public foundation as a sample-only concept; extensive work on either system remains gated on architecture, pilot, privacy, and source-access review.
 
 This plan turns the master brief into a staged build. Requirements from the brief are treated as confirmed; implementation choices below remain recommendations until TPSG's governance and community process accepts them.
 
@@ -62,6 +62,10 @@ Every adapter needs an owner, update schedule, error/staleness state, source ter
 ## Phase 4 — ecosystem connections
 
 Offer deliberate, separately consented entry points to NSD and ZAR. Define a versioned API contract and minimum data exchange. Keep the three systems independently operable, with distinct access controls, notices and retention. Add aggregated cross-system measures only after measurement definitions and privacy safeguards are approved.
+
+## ZAR delivery sequence
+
+The detailed ZAR scope is documented in [docs/zar-master-spec-v1.md](zar-master-spec-v1.md). Its first phase is an asset, Supabase, Vercel, source-permission, privacy, and architecture audit. Subsequent phases cover an evidence-based affordability MVP, confidential business-cost intelligence, source-linked legal/policy interventions, and carefully defined macroeconomic modelling. The PPR measure remains undefined until its owner supplies a definition. Do not add ZAR schema or payment workflows to the current TPSG foundation during the review phase.
 
 ## Delivery and cost approach
 
