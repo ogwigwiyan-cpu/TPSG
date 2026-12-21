@@ -88,7 +88,7 @@ Small adapters import or link source data and preserve the source URL, retrieval
 
 ### Data and identity layer
 
-Recommended production direction: PostgreSQL with a clear system boundary, separate schemas or projects for TPSG, NSD and ZAR, an identity mapping table that stores only purpose-specific opaque identifiers, and access policies enforced at the database/API boundary. Supabase is a candidate because it combines Postgres, authentication, storage and APIs; it is not configured or approved yet.
+Recommended production direction: PostgreSQL with a clear system boundary, separate schemas or projects for TPSG, NSD and ZAR, an identity mapping table that stores only purpose-specific opaque identifiers, and access policies enforced at the database/API boundary. An existing TPSG Supabase project is now connected to the Supabase account and active after restoration. Its recorded migration history contains tpsg_foundation_core; the current public schema query returned no tables, and existing custom schemas are present. The static prototype is not connected to this project. Inspect its migrations, schemas and access policies before making any schema change.
 
 ### Hosting and delivery
 
