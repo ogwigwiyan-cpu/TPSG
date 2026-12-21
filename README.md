@@ -31,6 +31,7 @@ GitHub's Vercel integration reported a Ready preview deployment for this branch.
 
 ## Project documents
 
+- [Master platform blueprint v2](docs/master-platform-blueprint-v2.md) — full brief translation, sitemap, journeys, source register, and review gates.
 - [Product principles](docs/product-principles.md)
 - [Architecture and product foundation](docs/architecture.md)
 - [Implementation plan](docs/implementation-plan.md)
