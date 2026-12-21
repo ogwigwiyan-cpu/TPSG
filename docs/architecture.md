@@ -1,6 +1,6 @@
 # TPSG architecture and product foundation
 
-> Read the [Master Platform Blueprint v2](master-platform-blueprint-v2.md) for the complete Citizen Agenda, Collective Voting Block, Citizen Oversight, NSD, and ZAR scope, full sitemap, journeys, source register, and review gates. This file is the shorter architecture foundation. The blueprint is a review draft; do not treat it as approval to collect live data or begin extensive feature development.
+> Read the [Master Platform Blueprint v2](master-platform-blueprint-v2.md) for the TPSG product map, full sitemap, journeys, and review gates. Read the separate [ZAR master technical specification](zar-master-spec-v1.md) for its economic intelligence engines, metric definitions, data/source boundaries, and gated delivery plan. Both are review drafts; neither approves live data collection or extensive feature development.
 
 ## Purpose
 
