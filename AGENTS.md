@@ -6,11 +6,12 @@ Read these files before changing product or application code:
 
 1. [README.md](README.md) — current build status and boundaries.
 2. [docs/master-platform-blueprint-v2.md](docs/master-platform-blueprint-v2.md) — full TPSG v2 product scope, sitemap, journeys, source register, architecture, and review gates.
-3. [docs/product-principles.md](docs/product-principles.md) — how the user's product-creation framework applies to TPSG.
-3. [docs/architecture.md](docs/architecture.md) — pillars, modules, data boundaries, roles and integration safeguards.
-4. [docs/implementation-plan.md](docs/implementation-plan.md) — delivery phases and current integration work.
+3. [docs/zar-master-spec-v1.md](docs/zar-master-spec-v1.md) — ZAR product engines, economic metric rules, source register, conceptual architecture, and gated roadmap.
+4. [docs/product-principles.md](docs/product-principles.md) — how the user's product-creation framework applies to TPSG.
+5. [docs/architecture.md](docs/architecture.md) — pillars, modules, data boundaries, roles and integration safeguards.
+6. [docs/implementation-plan.md](docs/implementation-plan.md) — delivery phases and current integration work.
 
-Treat the user's TPSG master brief and cross-chat TPSG decisions as the source of product intent. The v2 blueprint translates that brief into a review draft. Do not replace them with a generic civic portal plan or start extensive feature work before the blueprint and pilot rules are reviewed.
+Treat the user's TPSG master brief and cross-chat TPSG decisions as the source of product intent. The v2 blueprint translates that brief into a review draft. The separate ZAR specification translates the user's ZAR brief and keeps ZAR's purpose, records, and implementation gate distinct. Do not replace them with a generic civic portal plan or start extensive feature work before the relevant blueprint, ZAR architecture, and pilot rules are reviewed.
 
 ## Product purpose
 
@@ -22,7 +23,7 @@ Its three pillars are:
 - **Citizen Power** — coordinate participation, skills, resources and economic choices.
 - **Citizen Oversight** — follow public commitments, budgets, projects, service reports, institutional responses and corrective action.
 
-The **National Skills Database (NSD)** and **ZAR** are independent connected systems. NSD aims to map real skills and qualifications, test claimed shortages and improve access to opportunity. ZAR aims to help people use local purchasing and collective economic participation to support broad-based prosperity. Keep their purposes, records, authorisation and privacy notices separate.
+The **National Skills Database (NSD)** and **ZAR** are independent connected systems. NSD aims to map real skills and qualifications, test claimed shortages and improve access to opportunity. ZAR aims to connect economic intelligence, affordability, business-cost analysis, local production and lawful interventions to measurable outcomes. Its detailed requirements are in [docs/zar-master-spec-v1.md](docs/zar-master-spec-v1.md). Keep the systems' purposes, records, authorisation and privacy notices separate.
 
 TPSG is not a political party, an election system or a government authority. Do not present a citizen report, support count or consultation response as an official decision or verified finding.
 
