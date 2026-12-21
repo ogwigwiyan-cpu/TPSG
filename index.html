@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173a32">
+  <meta name="description" content="TPSG helps people understand public decisions, set shared priorities and follow commitments through to delivery.">
+  <title>TPSG — The People Shall Govern</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="TPSG home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>TPSG</strong><small>THE PEOPLE SHALL GOVERN</small></span>
+      </a>
+      <div class="sidebar-label">CITIZEN PLATFORM</div>
+      <nav class="primary-nav" aria-label="Platform sections">
+        <button class="nav-item is-active" type="button" data-nav="home" aria-current="page"><span class="nav-symbol">01</span><span>Overview</span></button>
+        <button class="nav-item" type="button" data-nav="agenda"><span class="nav-symbol">02</span><span>Citizen agenda</span></button>
+        <button class="nav-item" type="button" data-nav="power"><span class="nav-symbol">03</span><span>Citizen power</span></button>
+        <button class="nav-item" type="button" data-nav="oversight"><span class="nav-symbol">04</span><span>Citizen oversight</span></button>
+        <button class="nav-item" type="button" data-nav="legislation"><span class="nav-symbol">05</span><span>Legislation &amp; policy</span></button>
+        <button class="nav-item" type="button" data-nav="projects"><span class="nav-symbol">06</span><span>Community projects</span></button>
+      </nav>
+      <div class="sidebar-label secondary-label">CONNECTED SYSTEMS</div>
+      <nav class="primary-nav" aria-label="Connected systems">
+        <button class="nav-item" type="button" data-nav="skills"><span class="nav-symbol">N</span><span>NSD · Skills</span><span class="external-hint" aria-hidden="true">↗</span></button>
+        <button class="nav-item" type="button" data-nav="economy"><span class="nav-symbol">Z</span><span>ZAR · Economy</span><span class="external-hint" aria-hidden="true">↗</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-note">
+        <span class="note-orbit" aria-hidden="true">✳</span>
+        <p>Public life works better when people can see the whole journey.</p>
+        <a href="docs/architecture.md">How TPSG is designed <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="nav-item library-link" type="button" data-nav="library"><span class="nav-symbol">07</span><span>Knowledge library</span></button>
+      <div class="sidebar-footer"><span class="status-light"></span> Prototype workspace</div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-controls="sidebar" aria-expanded="false"><span aria-hidden="true">☰</span><span class="sr-only">Open navigation</span></button>
+        <div class="topbar-context"><span class="eyebrow">TPSG CIVIC DESK</span><span class="topbar-area" id="area-label">Community not set</span></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Search this view</span><input id="view-search" type="search" placeholder="Search this view"></label>
+          <button class="button button-light area-button" type="button" data-open-dialog="area-dialog"><span class="pin-icon" aria-hidden="true">⌖</span><span>Choose area</span></button>
+          <div class="avatar" aria-label="Participant preview">P</div>
+        </div>
+      </header>
+
+      <main class="main-content" id="main-content">
+        <div class="prototype-banner" role="status">
+          <span class="demo-dot" aria-hidden="true"></span>
+          <span><strong>Interactive prototype</strong> · Sample content only. Actions are not sent or saved.</span>
+          <a href="docs/architecture.md">Read the architecture <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <section class="page-view" data-page="home">
+          <div class="welcome-row">
+            <div>
+              <p class="eyebrow green-eyebrow">A CIVIC SYSTEM BUILT AROUND PEOPLE</p>
+              <h1>Make public life easier to understand — and easier to shape.</h1>
+              <p class="intro-copy">Set shared priorities, organise around practical solutions and follow public commitments through to delivery.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-view-target="agenda">Explore the Citizen Agenda <span aria-hidden="true">→</span></button>
+                <button class="text-button" type="button" data-open-dialog="area-dialog">Choose your community <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+            <div class="hero-art" aria-label="Three connected parts of citizen participation">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+              <div class="art-center"><span>PEOPLE</span><strong>↗</strong><span>POWER</span></div>
+              <span class="orbit-label orbit-label-top">Agenda</span><span class="orbit-label orbit-label-right">Action</span><span class="orbit-label orbit-label-left">Oversight</span>
+            </div>
+          </div>
+
+          <div class="section-heading"><div><p class="eyebrow">THE TPSG FRAMEWORK</p><h2>Three pillars. One public journey.</h2></div><span class="sample-tag">PRODUCT MODEL</span></div>
+          <div class="pillar-grid">
+            <article class="pillar-card agenda-card" data-searchable>
+              <div class="card-topline"><span class="pillar-index">01</span><span class="pillar-icon">A</span></div>
+              <p class="eyebrow">SET SHARED PRIORITIES</p><h3>Citizen Agenda</h3>
+              <p>Bring community needs into a clear agenda people can discuss, rank and track.</p>
+              <button class="card-link" type="button" data-view-target="agenda">Shape the agenda <span aria-hidden="true">→</span></button>
+            </article>
+            <article class="pillar-card power-card" data-searchable>
+              <div class="card-topline"><span class="pillar-index">02</span><span class="pillar-icon">P</span></div>
+              <p class="eyebrow">TURN PARTICIPATION INTO CAPACITY</p><h3>Citizen Power</h3>
+              <p>Connect people, local initiatives, useful skills and informed economic choices.</p>
+              <button class="card-link" type="button" data-view-target="power">See ways to take part <span aria-hidden="true">→</span></button>
+            </article>
+            <article class="pillar-card oversight-card" data-searchable>
+              <div class="card-topline"><span class="pillar-index">03</span><span class="pillar-icon">O</span></div>
+              <p class="eyebrow">FOLLOW THROUGH TO DELIVERY</p><h3>Citizen Oversight</h3>
+              <p>Follow commitments, evidence, institutional replies and corrective action over time.</p>
+              <button class="card-link" type="button" data-view-target="oversight">Explore oversight <span aria-hidden="true">→</span></button>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel priorities-panel" aria-labelledby="priority-heading">
+              <div class="panel-heading"><div><p class="eyebrow">CITIZEN AGENDA · SAMPLE VIEW</p><h2 id="priority-heading">What people are raising</h2></div><button class="icon-button" type="button" data-view-target="agenda" aria-label="Open Citizen Agenda">↗</button></div>
+              <div class="priority-list">
+                <article class="priority-row" data-searchable><span class="priority-number">01</span><div class="priority-content"><h3>Reliable water and local repairs</h3><p>Community need · sample content</p></div><span class="sample-count">24 <small>sample signals</small></span></article>
+                <article class="priority-row" data-searchable><span class="priority-number">02</span><div class="priority-content"><h3>Safer walking routes and roads</h3><p>Development priority · sample content</p></div><span class="sample-count">18 <small>sample signals</small></span></article>
+                <article class="priority-row" data-searchable><span class="priority-number">03</span><div class="priority-content"><h3>Skills pathways for young people</h3><p>Opportunity · sample content</p></div><span class="sample-count">12 <small>sample signals</small></span></article>
+              </div>
+              <div class="panel-footer"><span>Demonstration values only</span><button class="text-button" type="button" data-view-target="agenda">View all priorities <span aria-hidden="true">→</span></button></div>
+            </section>
+            <section class="panel journey-panel" aria-labelledby="journey-heading">
+              <div class="panel-heading"><div><p class="eyebrow">FROM PRIORITY TO PROGRESS</p><h2 id="journey-heading">Keep the journey visible.</h2></div><span class="journey-mark" aria-hidden="true">↗</span></div>
+              <div class="journey-steps">
+                <div class="journey-step"><span class="step-icon">01</span><div><strong>Listen</strong><p>People describe what needs to change.</p></div></div>
+                <div class="journey-line"></div>
+                <div class="journey-step"><span class="step-icon">02</span><div><strong>Organise</strong><p>Priorities connect to people and practical plans.</p></div></div>
+                <div class="journey-line"></div>
+                <div class="journey-step"><span class="step-icon">03</span><div><strong>Follow through</strong><p>Evidence and responses stay in view.</p></div></div>
+              </div>
+              <button class="button button-outline full-button" type="button" data-view-target="oversight">See the accountability journey <span aria-hidden="true">→</span></button>
+            </section>
+          </div>
+
+          <section class="ecosystem-strip">
+            <div><p class="eyebrow">CONNECTED, WITH CLEAR BOUNDARIES</p><h2>Participation. Skills. Economic power.</h2><p>TPSG connects to two distinct development systems. Each keeps its own purpose and data.</p></div>
+            <div class="ecosystem-links"><button type="button" data-view-target="skills"><span class="ecosystem-badge nsd-badge">N</span><span><strong>NSD</strong><small>Skills and opportunity</small></span><span aria-hidden="true">↗</span></button><button type="button" data-view-target="economy"><span class="ecosystem-badge zar-badge">Z</span><span><strong>ZAR</strong><small>Citizen economic power</small></span><span aria-hidden="true">↗</span></button></div>
+          </section>
+        </section>
+
+        <section class="page-view" data-page="agenda" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">PILLAR 01 · CITIZEN AGENDA</p><h1>Decide what matters together.</h1><p class="intro-copy">A public agenda should show the needs people raise, the discussion behind each priority and how support is developing.</p></div><button class="button button-primary" type="button" data-open-dialog="priority-dialog">＋ Add a priority</button></div>
+          <div class="mini-metrics"><div><span>Community needs</span><strong>Open submissions <small>prototype</small></strong></div><div><span>Prioritisation</span><strong>Transparent rules <small>to define</small></strong></div><div><span>Next step</span><strong>Consultation design <small>in progress</small></strong></div></div>
+          <div class="content-grid"><section class="panel"><div class="panel-heading"><div><p class="eyebrow">SAMPLE PRIORITY BOARD</p><h2>Issues people could organise around</h2></div><span class="sample-tag">SAMPLE</span></div><div class="agenda-list">
+            <article class="agenda-item" data-searchable><span class="agenda-rank">01</span><div><span class="category-pill">Basic services</span><h3>Reliable water and local repairs</h3><p>A sample priority to illustrate how a need could be described, discussed and linked to a responsible public institution.</p><div class="meta-line"><span>Scope: choose an area</span><span>Stage: discussion</span></div></div><button class="button button-small button-outline" type="button" data-support="water" aria-pressed="false">Support · 24 sample</button></article>
+            <article class="agenda-item" data-searchable><span class="agenda-rank">02</span><div><span class="category-pill warm-pill">Mobility</span><h3>Safer walking routes and roads</h3><p>Example of a community proposal that could connect a place, a public responsibility and evidence of progress.</p><div class="meta-line"><span>Scope: choose an area</span><span>Stage: discussion</span></div></div><button class="button button-small button-outline" type="button" data-support="roads" aria-pressed="false">Support · 18 sample</button></article>
+            <article class="agenda-item" data-searchable><span class="agenda-rank">03</span><div><span class="category-pill purple-pill">Opportunity</span><h3>Skills pathways for young people</h3><p>Example of a shared priority that could link to independent training and employment services in NSD.</p><div class="meta-line"><span>Scope: choose an area</span><span>Stage: discussion</span></div></div><button class="button button-small button-outline" type="button" data-support="skills" aria-pressed="false">Support · 12 sample</button></article>
+          </div></section><aside class="side-panel"><div class="side-card dark-side-card"><span class="side-card-kicker">A FAIR PROCESS</span><h3>Make the rules visible before people take part.</h3><p>Eligibility, closing dates, moderation and how results are used belong on every consultation.</p><button class="text-button light-text" type="button" data-open-dialog="priority-dialog">Draft a priority <span aria-hidden="true">→</span></button></div><div class="side-card"><p class="eyebrow">FUTURE AGENDA LEVELS</p><div class="level-list"><span>Community</span><span>Ward</span><span>Municipality</span><span>Province</span><span>National</span></div><p class="fine-print">The prototype has no official boundary data or live community totals.</p></div></aside></div>
+        </section>
+
+        <section class="page-view" data-page="power" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">PILLAR 02 · CITIZEN POWER</p><h1>Turn shared purpose into practical capacity.</h1><p class="intro-copy">Participation can connect people, skills, ideas and resources while protecting each person's independent choice.</p></div></div>
+          <div class="feature-grid"><article class="feature-card feature-green" data-searchable><span class="feature-number">01 / PARTICIPATE</span><div class="feature-icon">↗</div><h2>Join a civic process</h2><p>Find consultations, community initiatives and transparent ways to contribute.</p><button class="button button-outline" type="button" data-view-target="legislation">Find participation routes <span aria-hidden="true">→</span></button></article><article class="feature-card feature-gold" data-searchable><span class="feature-number">02 / CONTRIBUTE</span><div class="feature-icon">✳</div><h2>Offer skills and time</h2><p>Connect community projects with people who want to volunteer or share relevant experience.</p><button class="button button-outline" type="button" data-view-target="projects">Explore community projects <span aria-hidden="true">→</span></button></article><article class="feature-card feature-lilac" data-searchable><span class="feature-number">03 / CHOOSE</span><div class="feature-icon">◎</div><h2>Use economic voice</h2><p>Discover how ZAR could help people find local businesses and make informed choices.</p><button class="button button-outline" type="button" data-view-target="economy">Explore ZAR <span aria-hidden="true">→</span></button></article></div>
+          <div class="principle-callout"><span class="callout-symbol">✳</span><div><p class="eyebrow">POWER STAYS WITH PEOPLE</p><h2>Collective organisation does not transfer individual rights.</h2><p>People choose whether to participate, what to support and whether their identity is shown.</p></div></div>
+        </section>
+
+        <section class="page-view" data-page="oversight" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">PILLAR 03 · CITIZEN OVERSIGHT</p><h1>Follow the promise, the evidence and the response.</h1><p class="intro-copy">A matter should remain traceable from first report through institutional reply, corrective action and independent verification.</p></div><button class="button button-primary" type="button" data-open-dialog="report-dialog">＋ Draft a service report</button></div>
+          <div class="verification-legend"><span><i class="legend-dot reported"></i>Citizen-reported</span><span><i class="legend-dot source"></i>Source-linked</span><span><i class="legend-dot verified"></i>Independently reviewed</span><strong>Sample records only</strong></div>
+          <div class="oversight-board"><section class="panel"><div class="panel-heading"><div><p class="eyebrow">DELIVERY WATCH · SAMPLE</p><h2>Illustrative matter timeline</h2></div><span class="sample-tag">NOT LIVE</span></div><article class="case-card" data-searchable><div class="case-top"><div><span class="case-status status-reported">Reported · sample</span><h3>Water supply interruption</h3></div><button class="follow-button" type="button" data-follow="water-case" aria-pressed="false">＋ Follow</button></div><p>This sample shows how a report could move through a review and response process. It is not a real service complaint.</p><div class="timeline"><div class="timeline-item is-done"><span></span><div><strong>Report drafted</strong><small>Citizen-provided · example only</small></div></div><div class="timeline-item is-current"><span></span><div><strong>Evidence review</strong><small>Process step · no evidence attached</small></div></div><div class="timeline-item"><span></span><div><strong>Institution response</strong><small>Awaiting an authorised response</small></div></div><div class="timeline-item"><span></span><div><strong>Independent verification</strong><small>Not yet assessed</small></div></div></div></article><article class="case-card compact-case" data-searchable><div><span class="case-status status-source">Source-linked · example</span><h3>Municipal budget and project records</h3><p>Future public-source data needs a reporting period, source link, update date and coverage note.</p></div><button class="follow-button" type="button" data-follow="budget-case" aria-pressed="false">＋ Follow</button></article></section><aside class="side-panel"><div class="side-card"><p class="eyebrow">MEASURE WHAT WAS PROMISED</p><h3>Commitments need an owner, target and evidence.</h3><div class="check-list"><span>Responsible institution</span><span>Budget and time period</span><span>Deliverable and milestone</span><span>Source and verification state</span></div></div><div class="side-card support-card"><span class="support-mark">↗</span><h3>Official participation routes</h3><p>Escalation should point to the institution that has authority to respond.</p><a class="card-link" href="https://www.parliament.gov.za/have-your-say" target="_blank" rel="noreferrer">Parliament: Have Your Say <span aria-hidden="true">↗</span></a></div></aside></div>
+        </section>
+
+        <section class="page-view" data-page="legislation" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">PUBLIC PARTICIPATION</p><h1>Understand the process before a deadline passes.</h1><p class="intro-copy">Find official participation routes, plain-language guides and the original documents behind a public decision.</p></div></div>
+          <div class="content-grid"><section class="panel"><div class="panel-heading"><div><p class="eyebrow">PARTICIPATION ROUTES</p><h2>Follow the official source</h2></div><span class="sample-tag">LINKS ONLY</span></div><article class="resource-row" data-searchable><span class="resource-icon">P</span><div><span class="category-pill">Parliament of South Africa</span><h3>Have Your Say</h3><p>Official routes for bill submissions, oversight submissions, petitions and related participation.</p></div><a class="button button-small button-outline" href="https://www.parliament.gov.za/have-your-say" target="_blank" rel="noreferrer">Open source ↗</a></article><article class="resource-row" data-searchable><span class="resource-icon">§</span><div><span class="category-pill warm-pill">TPSG module</span><h3>Plain-language bill and policy guides</h3><p>Proposed feature. A guide should link to the original text, explain key points and show its author and review date.</p></div><button class="button button-small button-outline" type="button" data-toast="Guide library is a prototype concept; nothing is submitted.">View guide format</button></article><article class="resource-row" data-searchable><span class="resource-icon">↗</span><div><span class="category-pill purple-pill">Submission support</span><h3>Organise an evidence-based submission</h3><p>Proposed feature. TPSG can help prepare a draft; the person must review and submit through the official route.</p></div><button class="button button-small button-outline" type="button" data-toast="Submission drafting is not connected in this prototype.">How it could work</button></article></section><aside class="side-panel"><div class="side-card dark-side-card"><span class="side-card-kicker">PUBLIC PROCESS, CLEAR STATUS</span><h3>Every opportunity needs a real source and a checked deadline.</h3><p>Do not treat a TPSG draft, poll or discussion as an official submission.</p></div></aside></div>
+        </section>
+
+        <section class="page-view" data-page="projects" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">COMMUNITY DEVELOPMENT</p><h1>Move from identifying a problem to building a solution.</h1><p class="intro-copy">People can organise around practical work and track the resources, responsibilities and results involved.</p></div><button class="button button-primary" type="button" data-toast="Project proposals are not saved in this prototype.">＋ Propose a project</button></div>
+          <div class="feature-grid project-grid"><article class="project-card" data-searchable><div class="project-card-top water-art"><span class="project-icon">≈</span><span class="sample-tag">EXAMPLE</span></div><div class="project-card-body"><span class="category-pill">Water infrastructure</span><h2>Map community water points</h2><p>Illustrative project concept: gather publicly shareable observations, check them with residents and link records to the responsible institution.</p><div class="project-meta"><span>Proposed stage</span><strong>Idea</strong></div><button class="follow-button" type="button" data-follow="project-water" aria-pressed="false">＋ Follow this idea</button></div></article><article class="project-card" data-searchable><div class="project-card-top skills-art"><span class="project-icon">✳</span><span class="sample-tag">EXAMPLE</span></div><div class="project-card-body"><span class="category-pill purple-pill">Local opportunity</span><h2>Connect skills to community needs</h2><p>Illustrative concept linking a community need with a voluntary skills offer through the separate NSD service.</p><div class="project-meta"><span>Proposed stage</span><strong>Idea</strong></div><button class="follow-button" type="button" data-follow="project-skills" aria-pressed="false">＋ Follow this idea</button></div></article><article class="project-card" data-searchable><div class="project-card-top roads-art"><span class="project-icon">⌁</span><span class="sample-tag">EXAMPLE</span></div><div class="project-card-body"><span class="category-pill warm-pill">Community facilities</span><h2>Record maintenance priorities</h2><p>Illustrative concept showing how proposed work could be linked to milestones, public sources and follow-up checks.</p><div class="project-meta"><span>Proposed stage</span><strong>Idea</strong></div><button class="follow-button" type="button" data-follow="project-roads" aria-pressed="false">＋ Follow this idea</button></div></article></div>
+        </section>
+
+        <section class="page-view" data-page="skills" hidden>
+          <div class="connected-hero nsd-hero"><div><p class="eyebrow">CONNECTED SYSTEM · INDEPENDENT SERVICE</p><div class="connected-title"><span class="large-system-mark">N</span><h1>National Skills Database</h1></div><p class="intro-copy">NSD is the dedicated skills and employment system: helping people make sense of skills demand, training and opportunity.</p><button class="button button-primary" type="button" data-toast="NSD is described here as a separate connected system. Its service is not linked yet.">Explore NSD opportunities <span aria-hidden="true">→</span></button></div><div class="system-note"><span>BOUNDARY BY DESIGN</span><p>NSD keeps its own profile, purpose and data controls. A TPSG profile does not create an NSD account.</p></div></div>
+          <div class="feature-grid three-feature-grid"><article class="simple-feature" data-searchable><span class="simple-feature-icon">01</span><h2>Skills intelligence</h2><p>Understand skills supply, demand and claims about shortages using sourced, dated information.</p></article><article class="simple-feature" data-searchable><span class="simple-feature-icon">02</span><h2>Learning pathways</h2><p>Find qualifications, training, bursaries and support relevant to a person's goals.</p></article><article class="simple-feature" data-searchable><span class="simple-feature-icon">03</span><h2>Work opportunities</h2><p>Connect to public and private opportunities, including government, SETA and internship routes.</p></article></div>
+        </section>
+
+        <section class="page-view" data-page="economy" hidden>
+          <div class="connected-hero zar-hero"><div><p class="eyebrow">CONNECTED SYSTEM · INDEPENDENT SERVICE</p><div class="connected-title"><span class="large-system-mark zar-mark">Z</span><h1>ZAR · Citizen economic power</h1></div><p class="intro-copy">ZAR explores how informed purchasing, local businesses and collective economic participation can strengthen communities.</p><button class="button button-primary" type="button" data-toast="ZAR is described here as a separate connected system. Its service is not linked yet.">Explore ZAR <span aria-hidden="true">→</span></button></div><div class="system-note"><span>BOUNDARY BY DESIGN</span><p>ZAR keeps separate economic services and data. Participation should remain voluntary and transparent.</p></div></div>
+          <div class="feature-grid three-feature-grid"><article class="simple-feature" data-searchable><span class="simple-feature-icon">01</span><h2>Discover local business</h2><p>Find businesses and producers with clear information about their products and location.</p></article><article class="simple-feature" data-searchable><span class="simple-feature-icon">02</span><h2>Make informed choices</h2><p>See where information comes from and how any social or economic impact measure is defined.</p></article><article class="simple-feature" data-searchable><span class="simple-feature-icon">03</span><h2>Organise purchasing</h2><p>Explore collective buying opportunities with clear terms and no hidden transfer of personal data.</p></article></div>
+        </section>
+
+        <section class="page-view" data-page="library" hidden>
+          <div class="page-heading"><div><p class="eyebrow green-eyebrow">KNOWLEDGE &amp; TRANSPARENCY LIBRARY</p><h1>Start with the source. Make it easier to understand.</h1><p class="intro-copy">Plain-language guides should sit beside original documents, dates, coverage notes and corrections.</p></div></div>
+          <div class="library-grid"><a class="library-card" href="https://www.gov.za/documents/protection-personal-information-act" target="_blank" rel="noreferrer" data-searchable><span class="library-icon">§</span><span class="library-type">LEGISLATION · OFFICIAL SOURCE</span><h2>Protection of Personal Information Act</h2><p>Official South African government page for POPIA. Check the original text and current guidance before relying on a summary.</p><span class="library-open">Open official source ↗</span></a><a class="library-card" href="https://municipaldata.treasury.gov.za/" target="_blank" rel="noreferrer" data-searchable><span class="library-icon treasury-icon">R</span><span class="library-type">MUNICIPAL FINANCE · NATIONAL TREASURY</span><h2>Municipal finance data</h2><p>Public municipal finance information. Coverage, reporting period and data quality should accompany every displayed figure.</p><span class="library-open">Open official source ↗</span></a><a class="library-card" href="https://data.etenders.gov.za/" target="_blank" rel="noreferrer" data-searchable><span class="library-icon tender-icon">↗</span><span class="library-type">PROCUREMENT · NATIONAL TREASURY</span><h2>Transparency Portal</h2><p>Public procurement data published in OCDS-compatible formats. It is a published dataset, not a guarantee of complete coverage.</p><span class="library-open">Open official source ↗</span></a><a class="library-card" href="https://www.parliament.gov.za/have-your-say" target="_blank" rel="noreferrer" data-searchable><span class="library-icon parliament-icon">P</span><span class="library-type">PARTICIPATION · PARLIAMENT</span><h2>Have Your Say</h2><p>Official public participation routes for Parliament, including bill and oversight submissions.</p><span class="library-open">Open official source ↗</span></a></div>
+          <div class="source-note"><span class="source-note-icon">i</span><p><strong>Source discipline:</strong> Every future dashboard claim needs a publisher, date, geographic scope, method, verification label and limitations. This prototype does not ingest or calculate public data.</p></div>
+        </section>
+
+        <footer class="main-footer"><span>TPSG · The People Shall Govern</span><span><a href="docs/architecture.md">Architecture</a><a href="docs/implementation-plan.md">Implementation plan</a><a href="https://www.gov.za/documents/constitution-republic-south-africa-1996" target="_blank" rel="noreferrer">Constitution source ↗</a></span></footer>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="modal" id="area-dialog" aria-labelledby="area-dialog-title">
+    <form method="dialog"><button class="modal-close" aria-label="Close">×</button></form>
+    <p class="eyebrow green-eyebrow">YOUR COMMUNITY</p><h2 id="area-dialog-title">Choose an area to preview.</h2><p>This prototype does not look up official boundaries. Your text stays in this browser session and is not sent or saved.</p>
+    <form id="area-form"><label class="field-label" for="area-input">Ward or municipality label</label><input id="area-input" name="area" maxlength="100" autocomplete="off" placeholder="For example, Ward 12"><div class="modal-actions"><button class="button button-light" type="button" data-close-dialog>Cancel</button><button class="button button-primary" type="submit">Use this label</button></div></form>
+  </dialog>
+
+  <dialog class="modal" id="priority-dialog" aria-labelledby="priority-dialog-title">
+    <form method="dialog"><button class="modal-close" aria-label="Close">×</button></form>
+    <p class="eyebrow green-eyebrow">CITIZEN AGENDA · PROTOTYPE</p><h2 id="priority-dialog-title">Draft a community priority.</h2><p>Try the interaction with sample text. Nothing is submitted, stored or published.</p>
+    <form id="priority-form"><label class="field-label" for="priority-input">What needs attention?</label><textarea id="priority-input" name="priority" maxlength="300" required placeholder="Describe the need and who it affects."></textarea><label class="field-label" for="priority-scope">Possible scope</label><select id="priority-scope" name="scope"><option>Community</option><option>Ward</option><option>Municipality</option><option>Province</option><option>National</option></select><div class="modal-actions"><button class="button button-light" type="button" data-close-dialog>Cancel</button><button class="button button-primary" type="submit">Preview draft</button></div></form>
+  </dialog>
+
+  <dialog class="modal" id="report-dialog" aria-labelledby="report-dialog-title">
+    <form method="dialog"><button class="modal-close" aria-label="Close">×</button></form>
+    <p class="eyebrow green-eyebrow">CITIZEN OVERSIGHT · PROTOTYPE</p><h2 id="report-dialog-title">Draft a service report.</h2><p>This demo does not send reports or accept evidence uploads. Do not enter private or identifying information.</p>
+    <form id="report-form"><label class="field-label" for="report-category">Service area</label><select id="report-category" name="category"><option>Water</option><option>Electricity</option><option>Roads</option><option>Waste</option><option>Other</option></select><label class="field-label" for="report-input">What happened?</label><textarea id="report-input" name="report" maxlength="300" required placeholder="Use non-identifying sample text only."></textarea><div class="modal-actions"><button class="button button-light" type="button" data-close-dialog>Cancel</button><button class="button button-primary" type="submit">Preview report</button></div></form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
