@@ -1,2 +1,39 @@
-# TPSG
-The People Shall Govern — Permanent Civic Accountability &amp; Participation System
+# TPSG — The People Shall Govern
+
+TPSG is a citizen-led civic operating system for participation, collective action and continuous public accountability in South Africa.
+
+## Three pillars
+
+- **Citizen Agenda** — surface needs, deliberate, prioritise and shape public agendas.
+- **Citizen Power** — coordinate participation, skills, resources and economic choices.
+- **Citizen Oversight** — follow public commitments, budgets, projects, responses and evidence.
+
+NSD (National Skills Database) and ZAR are independent systems with distinct purposes and data boundaries. Any identity or data link must be narrow, consented and revocable.
+
+## Current build
+
+The public preview lives on `codex/tpsg-public-foundation`, based on the repository's existing `feature/geographic-foundation` Next.js branch. It includes:
+
+- A public home page connecting the three pillars.
+- Informational pages for Citizen Agenda, Citizen Power and Citizen Oversight.
+- A visible preview notice. No live reports, submissions, voting or evidence uploads are collected.
+- Authentication routes that remain closed unless a server-side feature flag is explicitly enabled.
+
+## Supabase status
+
+The existing TPSG Supabase project is active. Its applied `tpsg_foundation_core` migration defines 22 domain tables across `system`, `geography`, `identity`, `civic`, `taxonomy` and `audit`. RLS is enabled but those domain tables have no policies. The live database has no public `profiles` table.
+
+The current app branch contains separate migrations for `public.profiles` and a different geography structure. They are not applied. Do not enable account access or apply those migrations until the app and live schema are reconciled and access policies are reviewed.
+
+## Vercel status
+
+GitHub's Vercel status comment references a `tpsg` project with a failed deployment, while the connected Vercel API currently lists no projects and cannot inspect that project. Treat the app as undeployed until access is restored and a successful deployment is confirmed.
+
+## Project documents
+
+- [Product principles](docs/product-principles.md)
+- [Architecture and product foundation](docs/architecture.md)
+- [Implementation plan](docs/implementation-plan.md)
+- [Agent handoff](AGENTS.md)
+
+Never place secrets, private citizen information or real evidence in this public repository.
