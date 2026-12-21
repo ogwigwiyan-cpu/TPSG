@@ -27,7 +27,7 @@ The current app branch contains separate migrations for `public.profiles` and a 
 
 ## Vercel status
 
-GitHub's Vercel status comment references a `tpsg` project with a failed deployment, while the connected Vercel API currently lists no projects and cannot inspect that project. Treat the app as undeployed until access is restored and a successful deployment is confirmed.
+GitHub's Vercel integration reported a Ready preview deployment for this branch. [Open the preview](https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app). The Vercel API connector still returns 404 for project and deployment lookup, so it could not independently fetch the page or inspect runtime details.
 
 ## Project documents
 
