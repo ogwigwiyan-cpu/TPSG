@@ -14,6 +14,8 @@ NSD (National Skills Database) and ZAR are independent systems with distinct pur
 
 The public preview lives on `codex/tpsg-public-foundation`, based on the repository's existing `feature/geographic-foundation` Next.js branch. It includes:
 
+ZAR is currently a specification and review plan. There are no implemented ZAR workflows, live economic data integrations, or payment flows.
+
 - A public home page connecting the three pillars.
 - Informational pages for Citizen Agenda, Citizen Power and Citizen Oversight.
 - A visible preview notice. No live reports, submissions, voting or evidence uploads are collected.
