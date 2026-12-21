@@ -1,5 +1,7 @@
 # TPSG architecture and product foundation
 
+> Read the [Master Platform Blueprint v2](master-platform-blueprint-v2.md) for the complete Citizen Agenda, Collective Voting Block, Citizen Oversight, NSD, and ZAR scope, full sitemap, journeys, source register, and review gates. This file is the shorter architecture foundation. The blueprint is a review draft; do not treat it as approval to collect live data or begin extensive feature development.
+
 ## Purpose
 
 TPSG (The People Shall Govern) is a citizen-led civic operating system for participation, collective action and continuous public accountability in South Africa. Its purpose is to help people understand public decisions, set shared priorities, organise lawful action, and follow public commitments through to evidence of delivery.
@@ -35,6 +37,7 @@ TPSG is not a political party, an election tool, or a government authority. It c
 | Public home page | All three | Explains TPSG, participation, the three pillars, NSD and ZAR in plain language. |
 | Registration and profiles | Enabling service | Minimal identity, chosen location and interests; feeds participation only with consent. |
 | Citizen Agenda | Agenda | Needs, proposals, consultations, prioritisation, manifesto and constitution drafting. |
+| Collective Voting Block | Power + Agenda | Shared national agenda, transparent aggregation, equal party/candidate response, public commitments, and post-election accountability; individual ballots and preferences remain private. |
 | Participation and collective action | Power | Initiatives, surveys, collaboration, volunteer and resource mobilisation. |
 | Oversight dashboard | Oversight | Commitments, projects, budgets, procurement, service reports, evidence and escalation history. |
 | Legislation and policy | Agenda + Oversight | Plain-language guides, source documents, deadlines, submissions and status tracking. |
@@ -92,7 +95,7 @@ Recommended production direction: PostgreSQL with a clear system boundary, separ
 
 ### Hosting and delivery
 
-GitHub is the authoritative source for code, documentation and change history. The current prototype is plain HTML/CSS/JavaScript and can be served as a static site. GitHub Pages is a possible zero-cost public prototype host for this public repository. It must contain no secrets, personal information or private submissions. An authenticated application and evidence store need a separately reviewed host and backend. Google Sites may be considered as an information wrapper, but should not become a second source of truth for application code.
+GitHub is the authoritative source for code, documentation and change history. The current prototype is plain HTML/CSS/JavaScript and can be served as a static site. GitHub Pages is a possible zero-cost public prototype host for this public repository. It must contain no secrets, personal information or private submissions. An authenticated application and evidence store need a separately reviewed host and backend. The master brief specifies Google Sites as the initial public portal, with independently hosted apps embedded where supported. Test the actual Vercel deployment because external sites can block embedding, and retain direct-link fallbacks. Google Sites must not become a second source of truth for application code.
 
 ## Data model
 
