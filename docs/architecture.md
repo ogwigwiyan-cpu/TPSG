@@ -205,4 +205,4 @@ A read-only inspection of the active TPSG Supabase project found one applied mig
 
 Do not connect registration, onboarding, public reports or evidence uploads to the live database until the application model, schema exposure, grants and row-level policies have been reconciled and reviewed. No Supabase schema changes were made during this inspection.
 
-The Vercel connector can see the user's team but currently lists no projects and cannot inspect the project referenced by the repository's Vercel status comment. Treat the application as undeployed until the connection is restored and a deployment is confirmed.
+GitHub's Vercel integration reported a Ready preview deployment for this branch: https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app. The Vercel API connector still returns 404 for project and deployment lookup, so detailed runtime inspection remains unavailable.
