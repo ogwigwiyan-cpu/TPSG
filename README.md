@@ -8,7 +8,7 @@ TPSG is a citizen-led civic operating system for participation, collective actio
 - **Citizen Power** — coordinate participation, skills, resources and economic choices.
 - **Citizen Oversight** — follow public commitments, budgets, projects, responses and evidence.
 
-NSD (National Skills Database) and ZAR are independent systems with distinct purposes and data boundaries. Any identity or data link must be narrow, consented and revocable.
+NSD (National Skills Database) and ZAR are independent systems with distinct purposes and data boundaries. Any identity or data link must be narrow, consented and revocable. See the [ZAR technical specification](docs/zar-master-spec-v1.md) for its detailed review scope.
 
 ## Current build
 
@@ -31,7 +31,8 @@ GitHub's Vercel integration reported a Ready preview deployment for this branch.
 
 ## Project documents
 
-- [Master platform blueprint v2](docs/master-platform-blueprint-v2.md) — full brief translation, sitemap, journeys, source register, and review gates.
+- [Master platform blueprint v2](docs/master-platform-blueprint-v2.md) — full TPSG brief translation, sitemap, journeys, source register, and review gates.
+- [ZAR master technical specification v1](docs/zar-master-spec-v1.md) — independent economic intelligence and citizen action scope, data/source rules, system boundaries, phased plan, and architecture review gate.
 - [Product principles](docs/product-principles.md)
 - [Architecture and product foundation](docs/architecture.md)
 - [Implementation plan](docs/implementation-plan.md)
