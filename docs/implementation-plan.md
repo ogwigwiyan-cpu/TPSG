@@ -80,3 +80,8 @@ Measure whether people can:
 - Complete the central tasks using a mobile device and a low-bandwidth connection.
 
 Reach, submissions and support counts should be reported with coverage and participation-method limits. They must not be presented as a representative survey unless the method supports that conclusion.
+
+
+## Hosting status update
+
+GitHub's Vercel integration reports a Ready preview for the newer `codex/tpsg-public-foundation` branch. The Vercel API connection still cannot inspect the project or deployment, so verify runtime behavior and deployment settings through the available preview/dashboard before enabling production use.
