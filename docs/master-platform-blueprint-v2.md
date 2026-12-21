@@ -295,7 +295,28 @@ Keep precise location and political preference private by default. Public partic
 
 This is a product-control checklist, not legal advice or a compliance certification. Obtain appropriate South African privacy, electoral, education, employment, and consumer-law review before production workflows.
 
-## 8. Reuse and build strategy
+## 8. Market and value hypotheses to validate
+
+The master brief identifies scattered information, difficult pathways, unmeasured skills claims, disconnected civic processes, and poor follow-through as problems to solve. Treat these as product hypotheses until discovery interviews, task observation, source review, and community pilots confirm how often they occur and for whom.
+
+### Initial landscape map
+
+- **Official civic/election portals** publish authoritative processes, notices, registration information, results, and submissions. They remain the official route for these actions.
+- **Participatory platforms** such as Decidim provide proposals and deliberation workflows that TPSG can evaluate before building its own.
+- **Community reporting tools** such as Ushahidi demonstrate report intake and location-based issue workflows.
+- **Open-data catalogues** such as CKAN manage datasets and APIs; use only if a maintained catalogue solves a real user task.
+- **Career, qualification, and recruitment services** cover parts of career exploration, provider listings, training, vacancies, and CV matching. NSD's opportunity is to connect sourced qualification requirements, funding, experience, labour-market evidence, and mobility in one explainable pathway.
+
+This is an initial category scan, not a complete competitor benchmark. It does not establish competitor market share, user complaints, or unmet demand. Before product expansion, compare user tasks, access cost, language/accessibility, source traceability, freshness, geography, appeals, data portability, and integration options against leading services in each category.
+
+### Value hypothesis
+
+TPSG's strongest differentiation hypothesis is a traceable route from a citizen priority to agenda, equal institutional/party responses, commitments, budgets/projects, evidence, and correction. NSD's strongest differentiation hypothesis is a sourced pathway from a person's existing skills and school/study position to qualifications, funding, experience, work, and mobility. ZAR's strongest differentiation hypothesis is helping purchasing and local production information connect to evidence-backed opportunities.
+
+Treat “10x better” as a target for measurable workflow improvement, not a marketing claim. Measure time-to-find a reliable route, task completion, repeated information entry, source coverage, user comprehension, and follow-through against existing journeys before claiming an improvement. Test rural and low-bandwidth access, youth and adult career transitions, language needs, disability access, and unregistered/unaffiliated civic participation directly with prospective users.
+
+## 9. Reuse and build strategy
+
 
 Evaluate existing software before building a replacement:
 
@@ -307,7 +328,31 @@ Evaluate existing software before building a replacement:
 
 These are candidates, not approved dependencies. Compare security/update history, licence, hosting burden, languages/accessibility, moderation model, data export, API fit, and whether adoption is cheaper and safer than building the workflow. Record an explicit build/reuse decision per module.
 
-## 9. Delivery roadmap and review gates
+## 10. Sustainable economics, growth, and scaling plan
+
+Keep access to core public participation, published sources, civic accountability records, and essential career/funding information free to the person using them. Explore funding from grants, transparent public-interest partnerships, and optional services where they do not determine whose voice is heard or whether a person can see an official requirement.
+
+Potential models to test, not approved pricing:
+
+- **Free access:** public agenda, source library, oversight records, basic career navigation, and core ZAR discovery.
+- **Optional NSD premium:** explainable enhanced planning, document processing, or human-supported career services. Keep official criteria, deadlines, and alternative pathways visible without payment; do not imply guaranteed placement, funding, or income.
+- **ZAR services:** clearly priced optional business listings, analytics, logistics, or purchasing facilitation, with a firewall between payment and verification/ranking.
+- **Institutional/enterprise:** operational dashboards, data integration, or training services under published contracts. A buyer cannot purchase favourable coverage, suppress a public record, or obtain private citizen profiles.
+- **Pay-as-you-go:** consider low-cost usage credits for optional compute-heavy tools. Research local mobile-money and airtime-payment feasibility, fees, refunds, access, and regulation before choosing a provider. Never charge for democratic participation.
+
+Do not use political preference or civic behaviour for targeted ads. Do not sell private citizen profiles. If sponsorship or contextual advertising is ever considered, publish the sponsor and placement rules and keep it away from political views, eligibility decisions, evidence review, and public rankings.
+
+Build to the smallest measured workflow. Cache and version public data; batch refreshes; avoid upstream calls on each page view; use AI only where a tested task benefits; measure inference/storage/egress cost; and keep exportable source records. Verify current hosting, database, payment, and API quotas before relying on free tiers. A read-only prototype can be operated with minimal spend; secure accounts, private documents, and national-scale service need a named operator and budget.
+
+Scale through gated capacity:
+- **Community pilot:** one defined agenda and oversight workflow; manually curated source records; small, named operator team.
+- **Multi-community:** repeat only after measuring moderation load, source freshness, accessibility, and cost per completed workflow.
+- **National coverage:** automate selected integrations after rights, monitoring, recovery, data quality, and support ownership are proven.
+- **Regional/global career intelligence:** add countries and occupations one at a time with local source, credential, employment, and work-authorisation review.
+
+Growth should compound through shareable source-linked public records, community collaboration, reusable templates, open participation routes, and institutional response history. Measure durable value through repeat use, completed processes, timely responses, resolved issues, and source freshness. Keep user exports and public links portable.
+
+## 11. Delivery roadmap and review gates
 
 ### Phase 0 — requirements and architecture review
 
@@ -339,7 +384,7 @@ Add source connectors, geography, institutional response workflows, broader NSD 
 
 Measure whether people can explain the three pillars and the NSD/ZAR boundary; find an official route; trace a priority/report to response; identify the source and age of a claim; correct or appeal content; and complete tasks on a mobile device with limited bandwidth. Track source coverage, freshness, data-quality failures, process completion, safety/appeals, and cost per served workflow. Never present signups, support clicks, or platform submissions as representative national opinion.
 
-## 10. Open decisions for review
+## 12. Open decisions for review
 
 1. Which citizen community/municipality and user group should be the first governed pilot?
 2. Who has authority to define and moderate a Collective Voting Block process, and what equal party-response rules apply?
