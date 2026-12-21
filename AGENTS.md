@@ -36,7 +36,7 @@ This status snapshot describes the foundation work in the current draft PR:
 - The UI uses sample content and no live citizen records, real ward lookup, public-source ingestion, authentication, backend, uploads, analytics or integration credentials.
 - GitHub Pages settings have not been changed. A static site can be hosted there if the repository owner enables it.
 - Supabase account access is connected. The existing TPSG project was restored and most recently reported ACTIVE_HEALTHY. It has one recorded migration named tpsg_foundation_core, existing custom schemas, and no tables in the public schema. No schema changes were made during connection setup. The prototype is not yet wired to this database.
-- Vercel read access is available for the user's team, but no TPSG Vercel project exists. Creating a Git-linked project for ogwigwiyan-cpu/TPSG returned 403 Forbidden; no Vercel project or deployment was created. The account/team permission needs resolving before Vercel can be linked.
+- GitHub's Vercel integration now reports a `tpsg` project. PR #1's preview deployment failed; PR #2's `codex/tpsg-public-foundation` preview is reported Ready at https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app. The Vercel API connector still returns 404 for project/deployment lookup and cannot fetch the preview, so detailed runtime inspection remains unavailable.
 
 Treat all technical choices and integration candidates as recommendations unless marked confirmed in the architecture document. No government API connection, NSD service or ZAR service is configured by this work.
 
@@ -52,7 +52,7 @@ Before real public participation or personal data collection:
 6. Implement a small pilot workflow, then enforce access at the database/API layer and verify allowed and denied paths.
 7. Add one source integration at a time with provenance, coverage, data-quality and staleness labels.
 8. Define and build the separate NSD and ZAR integration contracts only after their owners and data boundaries are confirmed.
-9. Decide and enable hosting/deployment when the site is ready to publish.
+9. Inspect the Ready preview from PR #2 and resolve Vercel API access before any production deployment.
 
 Do not represent these items as complete because a screen, link or sample interaction exists.
 
