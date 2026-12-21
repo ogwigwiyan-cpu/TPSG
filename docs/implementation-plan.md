@@ -93,4 +93,4 @@ Next delivery work should:
 2. Map the current Next.js data model onto the existing canonical TPSG schemas or document a reviewed migration path.
 3. Define table-specific access rules and exposed-schema grants; do not apply a blanket `auth.uid()` policy to every table.
 4. Confirm private/public data boundaries and test allowed and denied access paths before opening registration.
-5. Restore Vercel project access and inspect the current deployment settings before publishing.
+5. Restore Vercel API project access, then compare API diagnostics with the Ready preview status reported by GitHub.
