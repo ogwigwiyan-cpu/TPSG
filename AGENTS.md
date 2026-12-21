@@ -51,5 +51,5 @@ Authentication is closed by default. It may only be enabled after a reviewed app
 
 The active Supabase project `tpyifxlezcychyccqipv` is healthy. Read-only inspection found one applied migration, `tpsg_foundation_core`, with 22 domain tables across `system`, `geography`, `identity`, `civic`, `taxonomy` and `audit`. RLS is enabled and there are no policies on those domain tables. There are no public `profiles` tables. The application's existing profile migrations are separate and unapplied. Do not run them against the live project or make database changes until the schema and table-specific policies are reviewed.
 
-The Vercel connector currently lists no project in the connected team and cannot inspect the project referenced by GitHub's Vercel status comment. Do not describe the site as deployed until Vercel access and a successful deployment are confirmed.
+GitHub's Vercel integration reported a Ready preview deployment for this branch: https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app. The Vercel API connector still returns 404 for the project and deployment and could not fetch the page, so detailed runtime inspection remains unavailable.
 
