@@ -3,9 +3,24 @@ import { createServerClient } from '@supabase/ssr'
 
 export async function middleware(request: NextRequest) {
   const response = NextResponse.next({ request: { headers: request.headers } })
+  const pathname = request.nextUrl.pathname
+  const isProtectedRoute =
+    pathname === '/dashboard' ||
+    pathname.startsWith('/dashboard/') ||
+    pathname === '/onboarding' ||
+    pathname === '/profile'
 
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? 'https://your-project.supabase.co'
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? 'placeholder-supabase-publishable-key'
+  if (!isProtectedRoute) {
+    return response
+  }
+
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL
+  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+  const pilotEnabled = process.env.TPSG_PILOT_AUTH_ENABLED === 'true'
+
+  if (!pilotEnabled || !url || !key) {
+    return NextResponse.redirect(new URL('/auth', request.url))
+  }
 
   const supabase = createServerClient(url, key, {
     cookies: {
@@ -22,12 +37,10 @@ export async function middleware(request: NextRequest) {
 
   const {
     data: { user },
+    error,
   } = await supabase.auth.getUser()
 
-  const protectedPaths = ['/dashboard', '/dashboard/', '/onboarding', '/profile']
-  const isProtectedRoute = protectedPaths.some((path) => request.nextUrl.pathname === path || request.nextUrl.pathname.startsWith('/dashboard/'))
-
-  if (isProtectedRoute && !user) {
+  if (error || !user) {
     return NextResponse.redirect(new URL('/auth', request.url))
   }
 
