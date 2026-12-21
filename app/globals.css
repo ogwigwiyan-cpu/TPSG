@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 html {
@@ -12,8 +12,8 @@ html {
 
 body {
   min-height: 100vh;
-  background: #020817;
-  color: #f8fafc;
+  background: #f6f4ed;
+  color: #1d3026;
 }
 
 * {
@@ -21,5 +21,11 @@ body {
 }
 
 ::selection {
-  background: rgba(251, 191, 36, 0.3);
+  background: rgba(237, 199, 121, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
