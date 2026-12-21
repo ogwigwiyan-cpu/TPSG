@@ -35,6 +35,14 @@ A user may choose a narrow connection between systems. Any identity or data exch
 
 ZAR may link a documented economic problem to a TPSG Citizen Oversight record where that institution-facing workflow is appropriate. ZAR retains its economic observations, business records, and purchasing activity in its own boundary.
 
+## Current baseline
+
+The TPSG branch contains a public foundation and product documents; it does not contain a ZAR application or live ZAR workflow. No ZAR price feed, business-cost collection, economic dashboard, purchase flow, or payment integration is implemented.
+
+The connected TPSG Supabase project is active and has an applied canonical migration with 22 domain tables. Row-level security is enabled and those domain tables have no policies. The current application has separate profile/geography migrations that are not applied and do not match the live schema. Do not enable account access or apply migrations until the database and application models have been reconciled and table-specific policies reviewed.
+
+GitHub's Vercel integration reports successful preview checks on the TPSG branch. The Vercel management connector cannot access the project by its known ID or team, so its settings and environment variables cannot be independently inspected or changed from this session. This leaves the application-to-Supabase runtime connection unverified. No ZAR database or Vercel environment configuration has been created.
+
 ## 3. Goals, measures, and interpretation
 
 ZAR should help users investigate:
