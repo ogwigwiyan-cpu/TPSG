@@ -5,11 +5,12 @@
 Read these files before changing product or application code:
 
 1. [README.md](README.md) — current build status and boundaries.
-2. [docs/product-principles.md](docs/product-principles.md) — how the user's product-creation framework applies to TPSG.
+2. [docs/master-platform-blueprint-v2.md](docs/master-platform-blueprint-v2.md) — full TPSG v2 product scope, sitemap, journeys, source register, architecture, and review gates.
+3. [docs/product-principles.md](docs/product-principles.md) — how the user's product-creation framework applies to TPSG.
 3. [docs/architecture.md](docs/architecture.md) — pillars, modules, data boundaries, roles and integration safeguards.
 4. [docs/implementation-plan.md](docs/implementation-plan.md) — delivery phases and current integration work.
 
-Treat the user's TPSG master brief and cross-chat TPSG decisions as the source of product intent. Do not replace them with a generic civic portal plan.
+Treat the user's TPSG master brief and cross-chat TPSG decisions as the source of product intent. The v2 blueprint translates that brief into a review draft. Do not replace them with a generic civic portal plan or start extensive feature work before the blueprint and pilot rules are reviewed.
 
 ## Product purpose
 
