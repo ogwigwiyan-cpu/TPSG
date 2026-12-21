@@ -49,6 +49,8 @@ Prefer interoperability, source provenance, user control and public trust over l
 
 This branch, `codex/tpsg-public-foundation`, starts from the existing `feature/geographic-foundation` application branch. It adds a public home page and pages for Citizen Agenda, Citizen Power and Citizen Oversight. They are informational preview pages with no live submissions or database integration.
 
+ZAR remains at specification and architecture review. No ZAR workflows, live economic data feeds, or payment flows have been implemented.
+
 Authentication is closed by default. It may only be enabled after a reviewed application/database mapping and access model are in place. Keep `TPSG_PILOT_AUTH_ENABLED=false` until then.
 
 The active Supabase project `tpyifxlezcychyccqipv` is healthy. Read-only inspection found one applied migration, `tpsg_foundation_core`, with 22 domain tables across `system`, `geography`, `identity`, `civic`, `taxonomy` and `audit`. RLS is enabled and there are no policies on those domain tables. There are no public `profiles` tables. The application's existing profile migrations are separate and unapplied. Do not run them against the live project or make database changes until the schema and table-specific policies are reviewed.
