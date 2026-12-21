@@ -35,8 +35,10 @@ This status snapshot describes the foundation work in the current draft PR:
 - Prototype draft, support, follow and area-label actions operate in the current page only. They are not submitted, sent to a service, or persisted after reload.
 - The UI uses sample content and no live citizen records, real ward lookup, public-source ingestion, authentication, backend, uploads, analytics or integration credentials.
 - GitHub Pages settings have not been changed. A static site can be hosted there if the repository owner enables it.
+- Supabase account access is connected. The existing TPSG project was restored and most recently reported ACTIVE_HEALTHY. It has one recorded migration named tpsg_foundation_core, existing custom schemas, and no tables in the public schema. No schema changes were made during connection setup. The prototype is not yet wired to this database.
+- Vercel read access is available for the user's team, but no TPSG Vercel project exists. Creating a Git-linked project for ogwigwiyan-cpu/TPSG returned 403 Forbidden; no Vercel project or deployment was created. The account/team permission needs resolving before Vercel can be linked.
 
-Treat all technical choices and integration candidates as recommendations unless marked confirmed in the architecture document. No Supabase project, government API connection, NSD service or ZAR service is configured by this work.
+Treat all technical choices and integration candidates as recommendations unless marked confirmed in the architecture document. No government API connection, NSD service or ZAR service is configured by this work.
 
 ## What remains to be done
 
