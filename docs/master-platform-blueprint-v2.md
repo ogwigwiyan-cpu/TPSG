@@ -1,6 +1,6 @@
 # TPSG master platform blueprint — brief v2
 
-**Status:** Review draft. This document translates the TPSG Master Platform Brief v2 into a product map and implementation sequence. It is not an approved legal policy, production data model, or permission to open public participation. The user-provided brief remains the source of product intent.
+**Status:** Review draft. This document translates the TPSG Master Platform Brief v2 into a product map and implementation sequence. It is not an approved legal policy, production data model, or permission to open public participation. The user-provided brief remains the source of product intent. ZAR's detailed independent product and technical review is in [docs/zar-master-spec-v1.md](zar-master-spec-v1.md); it also remains gated on audit and review.
 
 ## 1. Product definition
 
