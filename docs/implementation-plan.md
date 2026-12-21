@@ -1,5 +1,7 @@
 # TPSG implementation plan
 
+> The [Master Platform Blueprint v2](master-platform-blueprint-v2.md) is the complete product requirements and architecture review draft. Keep the current public foundation as a sample-only concept. The next extensive feature work is gated on review of the blueprint, pilot rules, privacy boundaries, and source access.
+
 This plan turns the master brief into a staged build. Requirements from the brief are treated as confirmed; implementation choices below remain recommendations until TPSG's governance and community process accepts them.
 
 ## Phase 0 — foundation and decisions
