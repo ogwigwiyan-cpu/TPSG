@@ -23,6 +23,6 @@ The current site is a static interactive prototype. All displayed activity is sa
 
 ## Source and deployment
 
-GitHub is the authoritative source for code and documentation. The site uses plain HTML, CSS and JavaScript with no build step or package dependencies. It can be served as a static site; enabling GitHub Pages is a repository setting and has not been changed by this branch.
+GitHub is the authoritative source for code and documentation. This branch contains a plain HTML/CSS/JavaScript prototype. The newer Next.js public build is on [`codex/tpsg-public-foundation`](https://github.com/ogwigwiyan-cpu/TPSG/tree/codex/tpsg-public-foundation), with a [Ready Vercel preview](https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app). The Vercel API connection cannot inspect that deployment yet.
 
 Never place personal information, private submissions or secrets in this repository.
