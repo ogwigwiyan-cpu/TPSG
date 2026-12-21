@@ -1,13 +1,10 @@
 import { createClient } from '@supabase/supabase-js'
 
-const placeholderUrl = 'https://your-project.supabase.co'
-const placeholderKey = 'placeholder-supabase-publishable-key'
-
 export function getSupabaseBrowserClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL
   const publishableKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
 
-  if (!url || !publishableKey || url === placeholderUrl || publishableKey === placeholderKey) {
+  if (!url || !publishableKey) {
     return null
   }
 
