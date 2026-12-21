@@ -195,3 +195,8 @@ Research found credible public or open-source components. These are candidates f
 - [Parliament Have Your Say](https://www.parliament.gov.za/have-your-say)
 - [Supabase architecture](https://supabase.com/docs/guides/getting-started/architecture) and [Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security)
 - [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+
+
+## Hosting status update
+
+The GitHub Vercel integration reports that the preview deployment for PR #2, from `codex/tpsg-public-foundation`, is Ready. The preview URL is https://tpsg-git-codex-tpsg-public-foundation-ogwigwiyan-cpus-projects.vercel.app. PR #1's earlier static-prototype preview reported an error. The connected Vercel API cannot currently resolve the project or deployment, so runtime logs and configuration were not inspected. No production deployment was requested or confirmed.
